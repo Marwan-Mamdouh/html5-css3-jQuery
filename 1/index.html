@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="./assets/css/style.css" />
+    </head>
+
+    <body>
+        <section class="center">
+            <video src="./assets/video/video.mp4"></video>
+        </section>
+        <section class="center">
+            <input type="button" value="play" id="play" />
+            <input type="button" value="<<" id="speedDown" />
+            <input type="button" value=">>" id="speedUp" />
+            <input type="button" value="<" id="goBackward5" />
+            <input type="button" value=">" id="goForward5" />
+            <span id="currentTime">00:00 / 00:00</span>
+        </section>
+        <section>
+            <label for="timeLine">time line</label>
+            <input
+                type="range"
+                name="timeLine"
+                id="timeLine"
+                step="1"
+                min="0"
+            />
+        </section>
+        <section>
+            <label for="volume">volume</label>
+            <input
+                type="range"
+                name="volume"
+                id="volume"
+                step="0.1"
+                min="0"
+                max="1"
+                value="1"
+            />
+        </section>
+        <script src="./src/script1.js"></script>
+    </body>
+</html>
